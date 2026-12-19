@@ -5,87 +5,137 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#143953">
+<meta name="theme-color" content="#17354a">
 <meta name="description" content="WhiteCity Link 是面向 Windows x64 的本机连接工具。本官网只说明产品，不收费、不接支付、不收集订单。">
 <title>WhiteCity Link · 连接你自己的电脑</title>
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<header class="wrap top">
-  <a class="brand" href="./">WhiteCity Link</a>
-  <nav aria-label="页面导航">
-    <a href="#features">产品</a><a href="#progress">进度</a><a href="#boundary">边界</a><a href="#faq">问答</a>
-  </nav>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">W</span><span>WhiteCity Link</span></a>
+    <nav aria-label="页面导航">
+      <a href="#features">产品</a><a href="#progress">当前阶段</a><a href="#boundary">边界</a><a href="#faq">常见问题</a>
+    </nav>
+  </div>
 </header>
 <main>
   <section class="wrap hero">
-    <p class="eyebrow">Windows x64 · 本机连接工具 · 授权候选阶段</p>
-    <h1>让云端 Codex<br>连接你自己的电脑。</h1>
-    <p class="lead">WhiteCity Link 通过你自己的 GitHub 私有仓库与自托管 Runner，把经你授权的本机工作区，提供给已接入的 Codex 项目对话。目录、读写档位与撤销由你决定。</p>
-    <div class="notice" role="status"><strong>本官网只说明产品，不收费。</strong> 这里不设价格、购买、订单、邮箱表单或支付链接；目前暂不提供公开下载。收费和许可证交付以后只会在软件内进行。</div>
-  </section>
-
-  <section class="wrap grid" id="features">
-    <article class="card"><h2>使用自己的通道</h2><p>连接使用你自己的 GitHub 账号、专用私有库和三路自托管执行器。官网不代管账号，也不接收你的仓库内容。</p></article>
-    <article class="card"><h2>两档工作区权限</h2><p>可选择只读或读写。只读只允许列表与读取；持续授权、关窗继续、重启恢复，清除目录或关闭授权即撤销。</p></article>
-    <article class="card"><h2>离线许可证</h2><p>正式发布时将采用签名许可证文件，客户端离线验签，不需要每次启动联网验证。本条不构成当前可购买的承诺。</p></article>
-  </section>
-
-  <section class="wrap split" id="progress">
-    <div>
-      <h2>当前进度</h2>
-      <ul>
-        <li>0.5.8 已通过软件信道的只读 <code>list</code> / <code>read</code> 实测，并保留可回退版本。</li>
-        <li>1.0.0-rc1 是授权候选，正在做许可证、签名与发布链验收；尚不能作为正式商品包。</li>
-        <li>读写档、真实窗口生命周期、约一小时轮换与正式签名安装器仍待验收。</li>
-        <li>公开下载开放前不会在本站提供安装包；请只使用将来由官方渠道明确公布的文件。</li>
-      </ul>
+    <div class="hero-copy">
+      <p class="eyebrow">Windows x64 · 本机连接工具 · 授权候选阶段</p>
+      <h1>让云端 Codex<br>连接<span class="accent">你自己的电脑</span>。</h1>
+      <p class="lead">通过你自己的 GitHub 私有仓库与自托管 Runner，把经你授权的本机工作区，提供给已接入的 Codex 项目对话。目录、读写档位与撤销由你决定。</p>
+      <div class="hero-actions">
+        <a class="button" href="#progress">查看当前阶段</a>
+        <a class="button button-quiet" href="#faq">常见问题</a>
+      </div>
+      <p class="notice-inline"><strong>本官网只说明产品，不收费。</strong> 这里不设价格、购买、订单、邮箱表单或支付链接；目前暂不提供公开下载。</p>
     </div>
-    <aside class="panel">
-      <h3>官网不做什么</h3>
-      <ul>
-        <li>不收款、不定价、不生成订单</li>
-        <li>不收集邮箱、账号或支付信息</li>
-        <li>不保存许可证私钥或 GitHub 令牌</li>
-        <li>不提供非官方安装包或修复工具</li>
-      </ul>
-      <p class="muted">本页面是纯静态 HTML/CSS，无脚本、无第三方字体、无统计代码、无外部资源请求。</p>
+    <aside class="flow-card" aria-label="连接路径示意">
+      <p class="flow-label">连接路径</p>
+      <div class="flow-node">已接入的 Codex 对话<span>使用你自己的账号</span></div>
+      <div class="flow-line" aria-hidden="true"></div>
+      <div class="flow-node">你的 GitHub 私有仓库<span>固定提交与三路自托管 Runner</span></div>
+      <div class="flow-line" aria-hidden="true"></div>
+      <div class="flow-node">你的 Windows 电脑<span>由你选择并授权的工作区</span></div>
+      <p class="flow-foot">数据走你自己的通道；本站没有后端，也不接收你的文件。</p>
     </aside>
   </section>
 
-  <section class="wrap split" id="boundary">
-    <div>
-      <h2>安全边界</h2>
-      <ul>
-        <li>工作区只读/读写限制只约束本产品的工作区请求，<strong>不是操作系统沙箱</strong>。</li>
-        <li>拥有仓库写权限、能修改工作流或取得当前 Windows 用户权限的人/程序，仍可能访问本机资源。</li>
-        <li>请只使用本人控制的可信私有库和设备，不添加不可信协作者，不把秘密写入请求或回执。</li>
-        <li>GitHub Actions、GitHub CLI、Codex 等第三方服务受各自条款约束；WhiteCity Link 是独立产品，不保证其永久可用。</li>
-      </ul>
+  <section class="wrap feature-section" id="features">
+    <div class="section-head">
+      <p class="eyebrow">核心体验</p>
+      <h2>连接、授权、撤销，都清楚可见。</h2>
     </div>
-    <aside class="panel">
-      <h3>官方声明</h3>
-      <p>WhiteCity Link 与 GitHub、OpenAI、Microsoft 没有隶属、代理、赞助或背书关系。GitHub、GitHub CLI、GitHub Actions Runner 与 Codex 是其各自权利人的产品或商标。</p>
-    </aside>
+    <div class="grid">
+      <article class="card">
+        <span class="card-number">01</span>
+        <h3>使用自己的通道</h3>
+        <p>连接使用你自己的 GitHub 账号、专用私有库和自托管执行器。官网不代管账号，也不接收你的仓库内容。</p>
+      </article>
+      <article class="card">
+        <span class="card-number">02</span>
+        <h3>两档工作区权限</h3>
+        <p>可选择只读或读写。持续授权、关窗继续、重启恢复；关闭授权或清除目录即撤销，已执行操作不会撤回。</p>
+      </article>
+      <article class="card">
+        <span class="card-number">03</span>
+        <h3>离线许可证</h3>
+        <p>正式发布时将采用签名许可证文件，客户端离线验签，不需要每次启动联网验证。当前仍为授权候选，尚不可购买。</p>
+      </article>
+    </div>
   </section>
 
-  <section class="wrap legal" id="faq">
-    <h2>常见问题</h2>
-    <h3>这里可以购买或下载吗？</h3>
-    <p>不可以。本官网只提供产品说明和文档入口，不收费、不接支付、暂不提供公开下载。未来开放时，购买与许可证交付只会在软件内进行；本页不会出现购买按钮。</p>
-    <h3>许可证如何验证？</h3>
-    <p>设计目标是完全离线验签：客户端只内置公钥，私钥不进入软件。当前提供的能力仍为授权候选，正式开放和适用版本范围以软件内说明为准。</p>
-    <h3>我的文件会经过你们的服务器吗？</h3>
-    <p>本官网没有后端，也不接收你的文件。产品功能依赖你自己控制的 GitHub 私有库、Actions 和本机执行器；相关数据由你和所使用第三方服务的条款约束。</p>
-    <h3>如何反馈问题？</h3>
-    <p>请通过官方代码仓库的 <a href="https://github.com/cybersoul2718-png/whitecity-link-site/issues">Issues</a> 反馈。不要在公开 Issue 中写入密钥、邮箱、订单信息、私人路径或文件正文。</p>
-    <h3>法律信息</h3>
-    <ul class="links">
-      <li><a href="legal/privacy.html">官网隐私说明</a></li>
-      <li><a href="legal/third-party.html">第三方组件与商标</a></li>
-    </ul>
+  <section class="status-band" id="progress">
+    <div class="wrap status-inner">
+      <div>
+        <p class="eyebrow">当前阶段</p>
+        <h2>授权候选，尚未公开下载或收费。</h2>
+      </div>
+      <ul class="status-list">
+        <li><strong>0.5.8</strong> 已完成软件信道的只读 <code>list</code> / <code>read</code> 实测，并保留可回退版本。</li>
+        <li><strong>1.0.0-rc1</strong> 正在做许可证、签名与发布链验收，尚不能作为正式商品包。</li>
+        <li>正式开放前不会在本站提供安装包；收费与许可证交付以后只在软件内进行。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="wrap boundary" id="boundary">
+    <div class="boundary-card">
+      <p class="eyebrow">先了解边界</p>
+      <h2>权限档位不是操作系统沙箱。</h2>
+      <p>工作区只读/读写限制只约束本产品的工作区请求。拥有仓库写权限、能修改工作流或取得当前 Windows 用户权限的人/程序，仍可能访问本机资源。请只使用本人控制的可信私有库和设备，不添加不可信协作者，不把秘密写入请求或回执。</p>
+    </div>
+  </section>
+
+  <section class="wrap faq" id="faq">
+    <div class="section-head">
+      <p class="eyebrow">常见问题</p>
+      <h2>你可能想先知道。</h2>
+    </div>
+    <details>
+      <summary>这里可以购买或下载吗？</summary>
+      <p>不可以。本官网只提供产品说明和文档入口，不收费、不接支付、暂不提供公开下载。未来开放时，购买与许可证交付只会在软件内进行；本页不会出现购买按钮。</p>
+    </details>
+    <details>
+      <summary>许可证如何验证？</summary>
+      <p>设计目标是完全离线验签：客户端只内置公钥，私钥不进入软件。当前提供的能力仍为授权候选，正式开放与适用版本范围以软件内说明为准。</p>
+    </details>
+    <details>
+      <summary>我的文件会经过你们的服务器吗？</summary>
+      <p>本官网没有后端，也不接收你的文件。产品功能依赖你自己控制的 GitHub 私有库、Actions 和本机执行器；相关数据由你和所使用第三方服务的条款约束。</p>
+    </details>
+    <details>
+      <summary>如何反馈问题？</summary>
+      <p>请通过官方代码仓库的 <a href="https://github.com/cybersoul2718-png/whitecity-link-site/issues">Issues</a> 反馈。不要在公开 Issue 中写入密钥、邮箱、订单信息、私人路径或文件正文。</p>
+    </details>
   </section>
 </main>
-<footer class="wrap"><p>WhiteCity Link · 非交易说明页面 · 暂未开放公开下载或收费</p></footer>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand brand-footer" href="./"><span class="brand-mark" aria-hidden="true">W</span><span>WhiteCity Link</span></a>
+      <p class="footer-about">面向 Windows x64 的本机连接工具。官网只提供说明和文档，不进行交易。</p>
+    </div>
+    <div>
+      <h2 class="footer-title">官网不做什么</h2>
+      <ul class="footer-list">
+        <li>不收费、不定价、不生成订单</li>
+        <li>不收集邮箱、账号或支付信息</li>
+        <li>不保存许可证私钥或 GitHub 令牌</li>
+        <li>不提供安装包下载或非官方工具</li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-title">独立产品声明</h2>
+      <p class="footer-about">WhiteCity Link 与 GitHub, Inc.、OpenAI、Microsoft 没有隶属、代理、赞助或背书关系。相关名称与产品是各自权利人的商标或产品。</p>
+      <ul class="footer-links">
+        <li><a href="legal/privacy.html">官网隐私说明</a></li>
+        <li><a href="legal/third-party.html">第三方组件与商标</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom"><p>WhiteCity Link · 非交易说明页面 · 暂未开放公开下载或收费</p></div>
+</footer>
 </body>
 </html>

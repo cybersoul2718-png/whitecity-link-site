@@ -37,9 +37,9 @@ nav { display: flex; flex-wrap: wrap; gap: 24px; }
 nav a { color: var(--muted); text-decoration: none; font-size: 14px; }
 nav a:hover { color: var(--teal); }
 
-.hero { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(290px, 0.88fr); gap: 56px; align-items: center; padding: 86px 0 72px; }
+.hero { display: grid; grid-template-columns: minmax(0, 1.16fr) minmax(280px, 0.84fr); gap: 48px; align-items: center; padding: 86px 0 72px; }
 .eyebrow { margin: 0 0 12px; color: var(--teal); font-size: 13px; font-weight: 700; letter-spacing: 0.045em; }
-h1 { margin: 0 0 24px; font-size: clamp(43px, 6vw, 76px); line-height: 1.1; letter-spacing: -0.045em; font-weight: 800; }
+h1 { margin: 0 0 24px; font-size: clamp(41px, 5.3vw, 66px); line-height: 1.12; letter-spacing: -0.045em; font-weight: 800; }
 h1 .accent { color: var(--teal); }
 .lead { max-width: 650px; margin: 0; color: var(--muted); font-size: 19px; line-height: 1.85; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 20px; }

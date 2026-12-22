@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="下载 WhiteCity Link Alpha 17.1 未签名 Windows 安装预览版，在浏览器本地校验文件并完成安装测试。">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self'; connect-src 'none'">
+<title>下载 WhiteCity Link · 通感工作室</title>
+<link rel="canonical" href="https://tongganstudio.com/link/download/">
+<link rel="icon" href="/logo.svg">
+<link rel="stylesheet" href="/studio.css?v=171">
+<script src="check.js" defer></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="/"><img src="/logo.svg" alt="">通感工作室</a>
+  <nav aria-label="主导航"><a href="/">首页</a><a href="/link/">WhiteCity Link</a><a href="/link/download/" aria-current="page">下载</a></nav>
+</header>
+<main>
+
+<div class="dark download">
+  <section>
+    <article>
+      <small>WINDOWS x64　/　ALPHA 17.1</small>
+      <h1>WhiteCity Link</h1>
+      <p>离线自检与项目预览。暂未开放远程连接。</p>
+      <a class="btn" href="WhiteCity-Link-060A17-r1-Setup-x64.exe" download>
+        <svg width="17" height="17" fill="currentColor" viewBox="0 0 18 18" aria-hidden="true"><path d="M0 0h8v8H0zM10 0h8v8h-8zM0 10h8v8H0zM10 10h8v8h-8z"/></svg>
+        下载 Windows 安装包
+      </a>
+      <span class="unsigned">未签名预览版</span>
+      <div class="spec">Windows 10/11 x64 · .NET Framework 4.8 · 22.57 MiB</div>
+    </article>
+    <img class="wave" src="/wave.svg" alt="">
+  </section>
+</div>
+<section class="row" id="check">
+  <h2>校验安装包</h2>
+  <article>
+    <p>安装前请选择下载的 EXE 文件。浏览器会在本机核对 SHA-256，文件不会上传。</p>
+    <div class="controls">
+      <label class="outline">选择文件校验<input type="file" id="file" accept=".exe" disabled></label>
+      <a href="SHA256SUMS.txt" download>下载校验值</a>
+    </div>
+    <div role="status" id="result"></div>
+    <code id="hash">8d6945c25006938c28b008dad9edd31d1f5fab8536828ed0258170d8007a40e5</code>
+    <p class="note">校验一致仅表示文件与发布版本相符。若校验不一致或系统发出安全警告，请停止安装并保留提示，勿关闭安全防护。</p>
+    <noscript>自动校验需要 JavaScript。也可以下载校验值并在本机手动核对。</noscript>
+  </article>
+</section>
+<section class="row" id="test">
+  <div><h2>测试清单</h2><p id="count" aria-live="polite"></p></div>
+  <article>
+    <label><input type="checkbox"><span><b>下载并校验</b>在未安装开发版的电脑上下载，确认校验一致。</span></label>
+    <label><input type="checkbox"><span><b>安装并启动</b>以当前用户安装，确认连接中心显示「本机执行器已就绪」。</span></label>
+    <label><input type="checkbox"><span><b>预览项目</b>在文档目录新建文件夹，只放入 a.md 和 b.cs 两个小文件。点击「选择项目」，确认显示「可用文件 2 份」且未共享。</span></label>
+    <label><input type="checkbox"><span><b>卸载并检查文件</b>关闭程序，在 Windows 设置中卸载「WhiteCity Link 安装预览版」。确认两个测试文件仍在且内容未变。</span></label>
+    <label><input type="checkbox"><span><b>重新安装</b>使用同一安装包重装，确认自检通过且未开启共享。</span></label>
+    <p class="note">勾选通过的步骤，复制结果后可自行反馈。请隐去账号、路径和项目内容。</p>
+    <button type="button" id="report" class="outline" disabled>复制测试结果</button>
+    <span role="status" id="copied"></span>
+    <textarea aria-label="测试结果" readonly hidden rows="7"></textarea>
+  </article>
+</section>
+</main>
+<footer>© 通感工作室<nav aria-label="网站信息"><a href="/legal/privacy.html">隐私说明</a><a href="/legal/third-party.html">第三方声明</a></nav></footer>
+</body>
+</html>

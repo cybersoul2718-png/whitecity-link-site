@@ -10,6 +10,6 @@ WhiteCity Link 的官方产品说明页（非交易静态页面）。
 - 在 [/link/download/](https://tongganstudio.com/link/download/) 提供未签名的 Alpha 17.1 离线安装预览版，SHA-256 校验和测试清单均在浏览器本地运行；
 - 不设后端、不加载第三方脚本、不收集访问者个人信息。
 
-[产品说明](https://tongganstudio.com/link/) 列出开放范围。更新包时同步核对文件名、字节数、页面摘要与 SHA256SUMS.txt。问题反馈请使用本仓库的 Issues，但不要在公开 Issue 中发送密钥、私人路径、订单邮箱或文件内容。
+[产品说明](https://tongganstudio.com/link/) 列出开放范围。主下载由 download.tongganstudio.com 提供，备用下载保留在 GitHub Pages。发布时先放置新的版本化备用包，再用相同文件名、长度、SHA-256 更新独立下载服务。核实主备文件与分段恢复结果后才切换页面按钮和 SHA256SUMS.txt。问题反馈请使用本仓库的 Issues，但不要在公开 Issue 中发送密钥、私人路径、订单邮箱或文件内容。
 
 WhiteCity Link 与 GitHub, Inc.、OpenAI、Microsoft 没有隶属、代理、赞助或背书关系。第三方组件与商标说明见线上页面 `legal/third-party.html`。

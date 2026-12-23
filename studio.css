@@ -88,3 +88,8 @@ footer{border-top:1px solid #ccc}
   .unsigned{display:block;margin:12px 0 0}
   .spec{margin-top:6px}
 }
+
+#test .account{display:flex;flex-wrap:wrap;gap:24px;margin:0 0 8px}
+.account a{text-decoration:underline;text-underline-offset:5px;color:#151515}
+#test label{line-height:1.75}
+.download small{font-size:14px}

@@ -4,11 +4,11 @@ WhiteCity Link 的官方产品说明页（非交易静态页面）。
 
 页面地址：https://tongganstudio.com/
 
-本仓库包含官网静态资源、离线安装预览包与发布配置。官网：
+本仓库包含官网静态资源、官方云内测包与发布配置。官网：
 
 - 不收费、不接支付、不提供价格、订单、邮箱或登录表单；
-- 在 [/link/download/](https://tongganstudio.com/link/download/) 提供未签名的 Alpha 17.1 离线安装预览版，SHA-256 校验和测试清单均在浏览器本地运行；
-- 不设后端、不加载第三方脚本、不收集访问者个人信息。
+- 在 [/link/download/](https://tongganstudio.com/link/download/) 提供未签名的 Alpha 20 受邀内测版，SHA-256 校验和测试清单均在浏览器本地运行；
+- 官网静态页不加载第三方脚本。受邀注册、登录和绑定由 link.tongganstudio.com 单独提供。
 
 [产品说明](https://tongganstudio.com/link/) 列出开放范围。主下载由 download.tongganstudio.com 提供，备用下载保留在 GitHub Pages。发布时先放置新的版本化备用包，再用相同文件名、长度、SHA-256 更新独立下载服务。核实主备文件与分段恢复结果后才切换页面按钮和 SHA256SUMS.txt。问题反馈请使用本仓库的 Issues，但不要在公开 Issue 中发送密钥、私人路径、订单邮箱或文件内容。
 

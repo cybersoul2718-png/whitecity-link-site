@@ -7,8 +7,8 @@ file.onchange = async () => {
   result.className = '';
   const selected = file.files[0];
   if (!selected) { result.textContent = ''; return; }
-  const fail = '文件与 Alpha 20 不一致，请勿运行。';
-  if (selected.size !== 23714225) { result.textContent = fail; return; }
+  const fail = '文件与 20.23 RC2 不一致，请勿运行。';
+  if (selected.size !== 85882213) { result.textContent = fail; return; }
   result.textContent = '正在本机校验…';
   try {
     const bytes = await crypto.subtle.digest('SHA-256', await selected.arrayBuffer());
@@ -32,7 +32,7 @@ steps.forEach(s=>s.onchange=update);
 update();
 byId('report').onclick = async () => {
   const lines = steps.map(s => s.closest('label').querySelector('b').textContent + '　' + (s.checked ? '通过' : '未确认'));
-  const report = ['WhiteCity Link 0.6.0-alpha.20', ...lines, 'Windows 版本及提示（请脱敏）'].join('\n');
+  const report = ['WhiteCity Link 20.23 RC2 · 双通道', ...lines, 'Windows 版本及提示（请脱敏）'].join('\n');
   try {
     await navigator.clipboard.writeText(report);
     byId('copied').textContent = '已复制';

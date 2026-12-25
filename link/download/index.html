@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="下载 WhiteCity Link Alpha 20 未签名内测版。在本机校验安装包，使用受邀账号绑定 Windows 电脑并测试远程读写。">
+<meta name="description" content="下载 WhiteCity Link 20.23 RC2 未签名双通道测试版。安装包包含 GitHub 免费通道和官方云执行器，下载后可在浏览器本地校验。">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self'; connect-src 'none'">
 <title>下载 WhiteCity Link · 通感工作室</title>
 <link rel="canonical" href="https://tongganstudio.com/link/download/">
 <link rel="icon" href="/logo.svg">
-<link rel="stylesheet" href="/studio.css?v=20">
-<script src="check.js?v=20" defer></script>
+<link rel="stylesheet" href="/studio.css?v=2023rc2">
+<script src="check.js?v=2023rc2" defer></script>
 </head>
 <body>
 <header>
@@ -22,15 +22,15 @@
 <div class="dark download">
   <section>
     <article>
-      <small>WINDOWS x64　/　ALPHA 20</small>
+      <small>WINDOWS x64　/　20.23 RC2</small>
       <h1>WhiteCity Link</h1>
-      <p>绑定 Windows 电脑，测试云端文件读写。仅限受邀账号使用，安装后默认不共享文件。</p>
-      <a class="btn" href="https://download.tongganstudio.com/WhiteCity-Link-060A20-Internal-x64.exe" download>
+      <p>一个安装包包含 GitHub 免费通道和官方云订阅通道。安装只做离线自检，连接时再登录。官方云目前限受邀账号。</p>
+      <a class="btn" href="https://download.tongganstudio.com/WhiteCity-Link-20.23-RC2-Dual-x64.exe" download>
         <svg width="17" height="17" fill="currentColor" viewBox="0 0 18 18" aria-hidden="true"><path d="M0 0h8v8H0zM10 0h8v8h-8zM0 10h8v8H0zM10 10h8v8h-8z"/></svg>
         下载 Windows 安装包
       </a>
       <span class="unsigned">未签名内测版</span>
-      <div class="spec">Windows 10/11 x64 · .NET Framework 4.8 · 22.62 MiB &nbsp;·&nbsp; <a href="WhiteCity-Link-060A20-Internal-x64.exe" download><u>备用下载</u></a></div>
+      <div class="spec">Windows 10/11 x64 · .NET Framework 4.8 · 81.90 MiB &nbsp;·&nbsp; <a href="WhiteCity-Link-20.23-RC2-Dual-x64.exe" download><u>备用下载</u></a></div>
     </article>
     <img class="wave" src="/wave.svg" alt="">
   </section>
@@ -41,10 +41,10 @@
     <p>安装前请选择下载的 EXE 文件。浏览器会在本机核对 SHA-256，文件不会上传。</p>
     <div class="controls">
       <label class="outline">选择文件校验<input type="file" id="file" accept=".exe" disabled></label>
-      <a href="SHA256SUMS.txt?v=20" download>下载校验值</a>
+      <a href="SHA256SUMS.txt?v=2023rc2" download>下载校验值</a>
     </div>
     <div role="status" id="result"></div>
-    <code id="hash">dc12bd3d8ed0a092db30b48e610b70f2276b07af68a378324def1b1405509420</code>
+    <code id="hash">a7417bae1322f1f1ef589e0ee32e5f6bf2ae9b7831b282e028f584352db61ce3</code>
     <p class="note">此版本没有 Windows 发布者签名。SHA-256 只能确认文件与发布包一致。若校验不符或 Windows 发出安全警告，请停止安装，保留提示并保持安全防护开启。</p>
     <noscript>自动校验需要 JavaScript。也可以下载校验值并在本机手动核对。</noscript>
   </article>
@@ -52,12 +52,18 @@
 <section class="row" id="test">
   <div><h2>测试清单</h2><p id="count" aria-live="polite"></p></div>
   <article>
+    <p>在独立测试机上使用普通账户，建议预留 1.5 GB 空间。两条通道可分别测试，切换窗口不会停止另一条通道。</p>
+    <label><input type="checkbox"><span><b>安装并启动</b>核对上方校验值。使用当前账户安装，从桌面打开 WhiteCity Link 20.23 RC2，确认能看到 GitHub 和官方云两个入口。</span></label>
+    <h3>GitHub 免费通道</h3>
+    <p>已内置 GitHub CLI 和 Actions Runner。请只用独立测试账号。登录会申请仓库及工作流权限，可能涉及其他私库。能修改工作流的人可能以当前 Windows 用户权限执行代码，目录授权不能限制执行器。</p>
+    <label><input type="checkbox"><span><b>三路验证</b>选择「连接电脑」，核对账号后再确认部署。在设备专用私库中核对主执行器、传输和读取三项检测结果。请勿添加协作者。</span></label>
+    <label><input type="checkbox"><span><b>工作区测试</b>选择不含敏感信息的测试目录，从只读开始。确认能读到测试文本，再关闭授权。请求、文件正文和回执可能保留在私库评论中。</span></label>
+    <label><input type="checkbox"><span><b>停止 GitHub 连接</b>点击「暂停全部」，等待任务结束。测试结束后从「连接电脑」登录并解除绑定，确认私库不再显示执行器。关窗只会收起到托盘。</span></label>
+    <h3>官方云订阅通道</h3>
     <p class="account"><a href="https://link.tongganstudio.com/account/">登录账号</a><a href="https://link.tongganstudio.com/account/register">受邀注册</a></p>
-    <label><input type="checkbox"><span><b>安装并启动</b>核对安装包后，以当前用户安装。打开 WhiteCity Link 官方云内测版，确认未开启共享。</span></label>
-    <label><input type="checkbox"><span><b>绑定电脑</b>登录账号页，点击「生成电脑配对码」。在本机应用中粘贴并点击「绑定电脑」。配对码 5 分钟内有效，请勿发给他人。</span></label>
-    <label><input type="checkbox"><span><b>确认工作区</b>在账号页刷新状态，点击「允许工作区申请」。工作区发起申请后刷新页面。核对 16 位指纹，一致后批准，再在电脑端输入相同指纹。</span></label>
-    <label><input type="checkbox"><span><b>测试读写</b>新建一个空文件夹，选择「当前目录读写」和「1 小时」，点击「开始共享」。保持窗口打开，让工作区新建、读回并回滚一个测试文件。</span></label>
-    <label><input type="checkbox"><span><b>停止共享</b>确认测试文件已清理，点击「停止共享」，检查工作区无法再访问该目录。退出网页不会停止共享。</span></label>
+    <label><input type="checkbox"><span><b>绑定电脑</b>选择「打开官方云」。在账号页生成电脑配对码，从「连接管理」粘贴配对码并绑定。按页面提示核对工作区指纹。请勿分享配对码。</span></label>
+    <label><input type="checkbox"><span><b>目录读写</b>选择新建的空白测试目录，核对范围后开启本地执行器。让已授权的工作区创建、读回并清理一个测试文件。首次测试请勿选择「整机」。</span></label>
+    <label><input type="checkbox"><span><b>停止官方云</b>关闭本地执行器，确认工作区无法继续访问。测试结束后到账号页解除绑定。</span></label>
     <p class="note">勾选通过的步骤，复制结果后可自行反馈。请隐去账号、路径和项目内容。</p>
     <button type="button" id="report" class="outline" disabled>复制测试结果</button>
     <span role="status" id="copied"></span>

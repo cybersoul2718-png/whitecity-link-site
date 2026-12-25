@@ -10,15 +10,15 @@
 <body>
 <header class="site-header"><div class="wrap header-inner"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">W</span><span>WhiteCity Link</span></a><nav><a href="../index.html">返回首页</a></nav></div></header>
 <main class="wrap legal">
-<p class="eyebrow">独立产品声明 · 2026-12-23</p>
+<p class="eyebrow">独立产品声明 · 2026-12-25</p>
 <h1>第三方组件与商标</h1>
 <p>WhiteCity Link 是独立产品，与 GitHub, Inc.、OpenAI、Microsoft 没有隶属、代理、赞助或背书关系。GitHub、GitHub CLI、GitHub Actions Runner、Codex、Windows 与 .NET 是其各自权利人的产品或商标。</p>
-<h2>Alpha 20 官方云内测版</h2>
-<p>安装包内含 <a href="https://nodejs.org/">Node.js</a> 24.22.3 Windows x64，版权与许可证见安装目录中的 <code>NODE-LICENSE.txt</code>。安装程序使用 <a href="https://nsis.sourceforge.io/License">NSIS</a> 制作。ws 和 jose 的许可证见安装目录中的 <code>THIRD-PARTY.txt</code>。本内测版不包含下述 GitHub CLI 或 GitHub Actions Runner。</p>
+<h2>20.23 RC2 双通道测试版</h2>
+<p>安装包内含 <a href="https://nodejs.org/">Node.js</a> 24.22.3 Windows x64，版权与许可证见安装目录中的 <code>NODE-LICENSE.txt</code>。安装程序使用 <a href="https://nsis.sourceforge.io/License">NSIS</a> 制作。ws 和 jose 的许可证见安装目录中的 <code>THIRD-PARTY.txt</code>。下述两个 GitHub 组件已内置，重新打包前核验上游 SHA-256，包内文件内容保持不变。</p>
 <h2>GitHub CLI</h2>
-<p>产品计划继续使用未改动的官方 GitHub CLI 发行包（<code>gh_2.108.0_windows_amd64.zip</code>）。上游项目为 <a href="https://github.com/cli/cli">cli/cli</a>，采用 MIT 许可证，版权声明为 “Copyright (c) 2019 GitHub Inc.”。上游压缩包中包含完整许可证文本。</p>
+<p>本版使用 GitHub CLI 2.108.0（<code>gh_2.108.0_windows_amd64.zip</code>）。上游项目为 <a href="https://github.com/cli/cli">cli/cli</a>，采用 MIT 许可证，版权声明为 “Copyright (c) 2019 GitHub Inc.”。许可证文本见 github/CLI-LICENSE.txt。</p>
 <h2>GitHub Actions Runner</h2>
-<p>基础版计划使用 GitHub Actions Runner 组件（<code>WhiteCityRunner-x64.zip</code>）。上游项目为 <a href="https://github.com/actions/runner">actions/runner</a>，项目采用 MIT 许可证，版权声明为 “Copyright (c) 2019 GitHub”。归档内还包含其他第三方组件，具体许可证和版权声明以各上游组件为准；正式商品包发布前将补全完整第三方声明清单。</p>
+<p>本版使用 GitHub Actions Runner 2.339.1（<code>WhiteCityRunner-x64.zip</code>）。上游项目为 <a href="https://github.com/actions/runner">actions/runner</a>，项目采用 MIT 许可证，版权声明为 “Copyright (c) 2019 GitHub”。许可证文本见 github/RUNNER-LICENSE.txt。随附的运行库及第三方组件适用各自许可证。</p>
 <h2>MIT 许可证正文</h2>
 <pre>Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -38,7 +38,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre>
 <h2>.NET Framework 与 Windows</h2>
-<p>应用使用 Windows 已安装的 .NET Framework 与 WPF，不随当前安装包分发 .NET 运行时。Windows 与 .NET 是 Microsoft 的商标；不存在 Microsoft 对 WhiteCity Link 的赞助或背书。</p>
+<p>应用使用 Windows 已安装的 .NET Framework 与 WPF，GitHub Actions Runner 自带运行所需的 .NET 组件。Windows 与 .NET 是 Microsoft 的商标；不存在 Microsoft 对 WhiteCity Link 的赞助或背书。</p>
 <p class="back-link"><a href="../index.html">返回 WhiteCity Link 首页</a></p>
 </main>
 <footer class="site-footer"><div class="wrap footer-bottom"><p>WhiteCity Link · 独立产品 · 非交易说明页面</p></div></footer>

@@ -1,5 +1,5 @@
 /*
-  Content-Security-Policy: default-src 'none'; style-src 'self'; script-src 'self'; connect-src 'none'; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'
+  Content-Security-Policy: default-src 'none'; style-src 'self'; script-src 'self'; connect-src https://tongganstudio.com/link/download/WhiteCity-Link-20.23-RC2-Dual-x64.exe https://download.tongganstudio.com/WhiteCity-Link-20.23-RC2-Dual-x64.exe; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
   Referrer-Policy: no-referrer

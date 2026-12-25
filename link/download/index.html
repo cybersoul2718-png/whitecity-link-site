@@ -5,12 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="下载 WhiteCity Link 20.23 RC2 未签名双通道测试版。安装包包含 GitHub 免费通道和官方云执行器，下载后可在浏览器本地校验。">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self'; connect-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self'; connect-src https://tongganstudio.com/link/download/WhiteCity-Link-20.23-RC2-Dual-x64.exe https://download.tongganstudio.com/WhiteCity-Link-20.23-RC2-Dual-x64.exe">
 <title>下载 WhiteCity Link · 通感工作室</title>
 <link rel="canonical" href="https://tongganstudio.com/link/download/">
 <link rel="icon" href="/logo.svg">
-<link rel="stylesheet" href="/studio.css?v=2023rc2">
+<link rel="stylesheet" href="/studio.css?v=2023rc2-speed1">
 <script src="check.js?v=2023rc2" defer></script>
+<script src="multi-rc2.js?v=1" defer></script>
 </head>
 <body>
 <header>
@@ -24,13 +25,21 @@
     <article>
       <small>WINDOWS x64　/　20.23 RC2</small>
       <h1>WhiteCity Link</h1>
-      <p>一个安装包包含 GitHub 免费通道和官方云订阅通道。安装只做离线自检，连接时再登录。官方云目前限受邀账号。</p>
+      <p>一次安装 GitHub 免费通道和官方云订阅通道。官方云目前限受邀账号。下载较慢时，可选择多线路下载，校验通过后点击保存。</p>
+      <div class="download-actions">
       <a class="btn" href="https://download.tongganstudio.com/WhiteCity-Link-20.23-RC2-Dual-x64.exe" download>
         <svg width="17" height="17" fill="currentColor" viewBox="0 0 18 18" aria-hidden="true"><path d="M0 0h8v8H0zM10 0h8v8h-8zM0 10h8v8H0zM10 10h8v8h-8z"/></svg>
         下载 Windows 安装包
       </a>
-      <span class="unsigned">未签名内测版</span>
-      <div class="spec">Windows 10/11 x64 · .NET Framework 4.8 · 81.90 MiB &nbsp;·&nbsp; <a href="WhiteCity-Link-20.23-RC2-Dual-x64.exe" download><u>备用下载</u></a></div>
+      <button type="button" id="multi" aria-controls="transfer" hidden>多线路下载</button>
+      <a class="btn" id="save-package" hidden>保存安装包</a>
+      </div>
+      <div id="transfer" hidden>
+        <div id="transfer-state" role="status"></div>
+        <progress id="transfer-bar" max="100" value="0" aria-label="分段下载进度"></progress>
+        <div id="transfer-stats"></div>
+      </div>
+      <div class="spec">未签名内测版 · 81.90 MiB · Windows 10/11 x64 · .NET Framework 4.8 &nbsp;·&nbsp; <a href="WhiteCity-Link-20.23-RC2-Dual-x64.exe" download><u>备用下载</u></a></div>
     </article>
     <img class="wave" src="/wave.svg" alt="">
   </section>
@@ -38,7 +47,8 @@
 <section class="row" id="check">
   <h2>校验安装包</h2>
   <article>
-    <p>安装前请选择下载的 EXE 文件。浏览器会在本机核对 SHA-256，文件不会上传。</p>
+    <p>普通下载后，请在此选择 EXE 文件。浏览器会在本机核对 SHA-256，文件不会上传。</p>
+    <p>多线路下载会同时使用主、备线路，自动核对每一段和完整文件。请保持页面打开，暂停后可在本页继续。刷新或关闭页面会清除进度。</p>
     <div class="controls">
       <label class="outline">选择文件校验<input type="file" id="file" accept=".exe" disabled></label>
       <a href="SHA256SUMS.txt?v=2023rc2" download>下载校验值</a>

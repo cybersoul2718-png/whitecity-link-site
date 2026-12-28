@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="下载 WhiteCity Link 20.23 RC2 未签名双通道测试版。安装包包含 GitHub 免费通道和官方云执行器，下载后可在浏览器本地校验。">
+<meta name="description" content="下载 WhiteCity Link 20.23 RC5 未签名双通道测试版。安装包包含 GitHub 免费通道和官方云执行器，下载后可在浏览器本地校验。">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self'; connect-src https://tongganstudio.com/link/download/WhiteCity-Link-20.23-RC2-Dual-x64.exe https://download.tongganstudio.com/WhiteCity-Link-20.23-RC2-Dual-x64.exe">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self'; connect-src https://tongganstudio.com/link/download/WhiteCity-Link-20.23-RC5-Dual-x64.exe https://download.tongganstudio.com/WhiteCity-Link-20.23-RC5-Dual-x64.exe">
 <title>下载 WhiteCity Link · 通感工作室</title>
 <link rel="canonical" href="https://tongganstudio.com/link/download/">
 <link rel="icon" href="/logo.svg">
-<link rel="stylesheet" href="/studio.css?v=2023rc2-speed1">
-<script src="check.js?v=2023rc2" defer></script>
-<script src="multi-rc2.js?v=1" defer></script>
+<link rel="stylesheet" href="/studio.css?v=2023rc5-speed1">
+<script src="check.js?v=2023rc5" defer></script>
+<script src="multi-rc5.js?v=1" defer></script>
 </head>
 <body>
 <header>
@@ -23,11 +23,11 @@
 <div class="dark download">
   <section>
     <article>
-      <small>WINDOWS x64　/　20.23 RC2</small>
+      <small>WINDOWS x64　/　20.23 RC5</small>
       <h1>WhiteCity Link</h1>
-      <p>一次安装 GitHub 免费通道和官方云订阅通道。官方云目前限受邀账号。下载较慢时，可选择多线路下载，校验通过后点击保存。</p>
+      <p>一次安装，包含 GitHub 免费通道和受邀使用的官方云。新版提供分步配对和 ChatGPT、Codex 独立窗口入口。下载较慢时，可选择多线路下载。</p>
       <div class="download-actions">
-      <a class="btn" href="https://download.tongganstudio.com/WhiteCity-Link-20.23-RC2-Dual-x64.exe" download>
+      <a class="btn" href="https://download.tongganstudio.com/WhiteCity-Link-20.23-RC5-Dual-x64.exe" download>
         <svg width="17" height="17" fill="currentColor" viewBox="0 0 18 18" aria-hidden="true"><path d="M0 0h8v8H0zM10 0h8v8h-8zM0 10h8v8H0zM10 10h8v8h-8z"/></svg>
         下载 Windows 安装包
       </a>
@@ -39,7 +39,7 @@
         <progress id="transfer-bar" max="100" value="0" aria-label="分段下载进度"></progress>
         <div id="transfer-stats"></div>
       </div>
-      <div class="spec">未签名内测版 · 81.90 MiB · Windows 10/11 x64 · .NET Framework 4.8 &nbsp;·&nbsp; <a href="WhiteCity-Link-20.23-RC2-Dual-x64.exe" download><u>备用下载</u></a></div>
+      <div class="spec">未签名内测版 · 82.15 MiB · Windows 10/11 x64 · .NET Framework 4.8 &nbsp;·&nbsp; <a href="WhiteCity-Link-20.23-RC5-Dual-x64.exe" download><u>备用下载</u></a></div>
     </article>
     <img class="wave" src="/wave.svg" alt="">
   </section>
@@ -51,10 +51,10 @@
     <p>多线路下载会同时使用主、备线路，自动核对每一段和完整文件。请保持页面打开，暂停后可在本页继续。刷新或关闭页面会清除进度。</p>
     <div class="controls">
       <label class="outline">选择文件校验<input type="file" id="file" accept=".exe" disabled></label>
-      <a href="SHA256SUMS.txt?v=2023rc2" download>下载校验值</a>
+      <a href="SHA256SUMS.txt?v=2023rc5" download>下载校验值</a>
     </div>
     <div role="status" id="result"></div>
-    <code id="hash">a7417bae1322f1f1ef589e0ee32e5f6bf2ae9b7831b282e028f584352db61ce3</code>
+    <code id="hash">5178d755e97631789711455c9ef9644da070fdf7e33dd810fbe20b9200439af7</code>
     <p class="note">此版本没有 Windows 发布者签名。SHA-256 只能确认文件与发布包一致。若校验不符或 Windows 发出安全警告，请停止安装，保留提示并保持安全防护开启。</p>
     <noscript>自动校验需要 JavaScript。也可以下载校验值并在本机手动核对。</noscript>
   </article>
@@ -62,8 +62,8 @@
 <section class="row" id="test">
   <div><h2>测试清单</h2><p id="count" aria-live="polite"></p></div>
   <article>
-    <p>在独立测试机上使用普通账户，建议预留 1.5 GB 空间。两条通道可分别测试，切换窗口不会停止另一条通道。</p>
-    <label><input type="checkbox"><span><b>安装并启动</b>核对上方校验值。使用当前账户安装，从桌面打开 WhiteCity Link 20.23 RC2，确认能看到 GitHub 和官方云两个入口。</span></label>
+    <p>请在独立测试机上用普通 Windows 账户，预留 1.5 GB 空间。先停用旧版，使用独立测试账号，保留其他电脑的绑定。切换页面不会停止另一条通道。</p>
+    <label><input type="checkbox"><span><b>安装并启动</b>核对上方校验值。使用当前账户安装，从桌面打开 WhiteCity Link 20.23 RC5，确认两个通道入口可见。分别打开 ChatGPT 与 Codex。默认浏览器为 Edge 或 Chrome 时优先使用独立窗口，其他浏览器可能显示地址栏。</span></label>
     <h3>GitHub 免费通道</h3>
     <p>已内置 GitHub CLI 和 Actions Runner。请只用独立测试账号。登录会申请仓库及工作流权限，可能涉及其他私库。能修改工作流的人可能以当前 Windows 用户权限执行代码，目录授权不能限制执行器。</p>
     <label><input type="checkbox"><span><b>三路验证</b>选择「连接电脑」，核对账号后再确认部署。在设备专用私库中核对主执行器、传输和读取三项检测结果。请勿添加协作者。</span></label>
@@ -71,9 +71,9 @@
     <label><input type="checkbox"><span><b>停止 GitHub 连接</b>点击「暂停全部」，等待任务结束。测试结束后从「连接电脑」登录并解除绑定，确认私库不再显示执行器。关窗只会收起到托盘。</span></label>
     <h3>官方云订阅通道</h3>
     <p class="account"><a href="https://link.tongganstudio.com/account/">登录账号</a><a href="https://link.tongganstudio.com/account/register">受邀注册</a></p>
-    <label><input type="checkbox"><span><b>绑定电脑</b>选择「打开官方云」。在账号页生成电脑配对码，从「连接管理」粘贴配对码并绑定。按页面提示核对工作区指纹。请勿分享配对码。</span></label>
-    <label><input type="checkbox"><span><b>目录读写</b>选择新建的空白测试目录，核对范围后开启本地执行器。让已授权的工作区创建、读回并清理一个测试文件。首次测试请勿选择「整机」。</span></label>
-    <label><input type="checkbox"><span><b>停止官方云</b>关闭本地执行器，确认工作区无法继续访问。测试结束后到账号页解除绑定。</span></label>
+    <label><input type="checkbox"><span><b>绑定电脑</b>在「官方云」选择「去账号页取码」。用受邀测试账号生成电脑配对码，回到连接中心选择「粘贴电脑配对码」。核对账号尾号和工作区指纹后再批准。请勿分享配对码，已有绑定时请勿重置。</span></label>
+    <label><input type="checkbox"><span><b>目录读写</b>选择新建的空白测试目录，核对范围后开启本地执行器。让已授权的工作区创建、读回并清理一个测试文件。首次测试请勿选择「整机」，保持「本机开发」关闭。PowerShell 按 Windows 用户权限执行，起始目录无法限制它能访问的文件。</span></label>
+    <label><input type="checkbox"><span><b>停止官方云</b>关闭本地执行器，确认工作区无法继续访问。如需解绑，请先确认使用的是测试账号。解除全部绑定可能影响其他电脑。</span></label>
     <p class="note">勾选通过的步骤，复制结果后可自行反馈。请隐去账号、路径和项目内容。</p>
     <button type="button" id="report" class="outline" disabled>复制测试结果</button>
     <span role="status" id="copied"></span>
